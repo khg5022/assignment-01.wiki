@@ -8,7 +8,7 @@
 <img width="444" alt="image" src="https://user-images.githubusercontent.com/112966041/190063855-7f0a4174-a927-45af-a724-3182c29c5fe5.png">
 
 3. 데이터 로드
-<img width="411" alt="image" src="https://user-images.githubusercontent.com/112966041/190064065-dcaf04ce-ac79-499d-91fa-fb9cd3bae00e.png">
+<img width="314" alt="image" src="https://user-images.githubusercontent.com/112966041/190065563-ff8e155d-0115-4802-9d71-9910ed3e8b0a.png">
 
 <img width="352" alt="image" src="https://user-images.githubusercontent.com/112966041/190064091-0bc1ba34-53fd-4cf3-a363-2016b09ecf10.png">
 
