@@ -15,5 +15,6 @@
 <img width="286" alt="image" src="https://user-images.githubusercontent.com/112966041/190064166-515697b8-3ea2-49f4-9090-3dca44f0f263.png">
 
 <img width="613" alt="image" src="https://user-images.githubusercontent.com/112966041/190064308-9a4b8b2b-f92d-4dfc-a106-bdfc1618a4c0.png">
-4. 결과
+
+
 <img width="621" alt="image" src="https://user-images.githubusercontent.com/112966041/190064342-1f0ff5f1-ed2f-4a77-a2e0-23a5ba93e9ea.png">
