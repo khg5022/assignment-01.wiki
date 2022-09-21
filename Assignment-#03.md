@@ -1,5 +1,6 @@
 1.R 및 R패키지 다운로드하고 설치
-<img width="1066" alt="image" src="https://user-images.githubusercontent.com/112966041/191067449-048ea3d1-b3c6-4fd5-8def-d5b4121664b6.png">
+<img width="1276" alt="image" src="https://user-images.githubusercontent.com/112966041/191414829-b270fe03-697c-4086-9fd5-d19d553aeb38.png">
+
 
 2. 지도 데이터 불러오기
 
